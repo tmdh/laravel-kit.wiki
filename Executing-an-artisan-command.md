@@ -1,0 +1,1 @@
+You can execute 61 artisan commands with Laravel Kit. There are 4 artisan command sections in Laravel Kit - **Auth**, **Migrate**, **Make**, **Route**, **Queue**, **More**.
