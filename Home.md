@@ -67,5 +67,5 @@ Click **Show in Explorer** button to show the project directory in Finder (for m
 
 By clicking **Open in Editor**, you can open your project with your favorite text editor. You must specify *Open in Editor* command in *Settings*. These are the commands for several text editors:
 
-- Sublime Text 3 - `subl .`
-- Visual Studio Code - `code .`
+- Sublime Text 3 - `subl .` [macOS](https://gist.github.com/adrianorsouza/df4759b0583dcd112da4) | [Windows](https://stackoverflow.com/questions/39691547/sublime-text-3-subl-command-not-working-in-windows-10#answer-39713501)
+- Visual Studio Code - `code .` [macOS](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line) | [Windows](https://code.visualstudio.com/docs/setup/windows#_installation)
