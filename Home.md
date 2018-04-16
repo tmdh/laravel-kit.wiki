@@ -49,7 +49,7 @@ If you want see the full output of a command execution, then go to **Console** s
 
 ## Package Store
 
-Install your favorite Laravel packages with Package Store. Search for packages by typing in the search bar. [See more](https://raw.githubusercontent.com/tarequemdhanif/laravel-kit/master/STORE.md)
+Install your favorite Laravel packages with Package Store. Search for packages by typing in the search bar. [See more](https://github.com/tarequemdhanif/laravel-kit/blob/master/STORE.md)
 
 ## Top bar
 
