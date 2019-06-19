@@ -17,7 +17,7 @@ Creating a Laravel application is super easy.
 1. Go to Project > New Project.
 2. Create a new folder, select the new folder and click Create.
 
-This will create a fresh Laravel 5.5 application.
+This will create a fresh Laravel 5.8 application.
 
 ## Opening an existing Laravel application
 
@@ -28,7 +28,7 @@ You can also open an existing Laravel project.
 1. Go to Project > Open Project.
 2. Select an existing Laravel application folder and click Open.
 
-**N.B: The project will be opened if `php artisan -V` passes.**
+**N.B: The project will be opened if `php artisan -V` command returns no error.**
 
 ## Executing an artisan command
 
@@ -46,10 +46,6 @@ You can execute 61 artisan commands with Laravel Kit. There are 6 artisan comman
 ## Console
 
 If you want see the full output of a command execution, then go to **Console** section.
-
-## Package Store
-
-Install your favorite Laravel packages with Package Store. Search for packages by typing in the search bar. [See more](https://github.com/tarequemdhanif/laravel-kit/blob/master/STORE.md)
 
 ## Top bar
 
