@@ -30,7 +30,7 @@ To reload all the artisan commands, Go to **Project -> Reload Project**.
 
 Go to **Artisan**. Click **Serve** from the top bar to serve. This will execute `php artisan serve`. Then click **Stop** to stop serving the application.
 
-## Openiing in code editor
+## Opening in code editor
 
 By clicking **Open in Editor**, you can open your project with your favorite text editor. You must specify *Open in Editor* command in *Settings*. These are the commands for several text editors:
 
