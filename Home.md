@@ -1,67 +1,58 @@
-# Welcome to the Laravel Kit wiki!
+## Introduction
 
-![Laravel Kit logo](https://github.com/tarequemdhanif/laravel-kit/raw/master/build/icons/png/128x128.png)
+Kit is an admin panel desktop app for Laravel projects. You can execute artisan commands in a graphical user interface and also tinker with your project.
 
-## What is Laravel Kit?
+## Installation
 
-[Laravel](https://laravel.com) is now one of the best PHP framework. When beginners start learning Laravel, they may get using artisan commands a quite bit harder. But what about an application which does this work without using any terminal or ```bash``` like stuffs? within a nice UI? Laravel Kit does exactly the same thing.
+Go to [Downloads](https://github.com/tmdh/laravel-kit#download).
 
-![Laravel Kit GIF](https://github.com/tarequemdhanif/laravel-kit/raw/master/lk.gif)
+## How does it work?
 
-## Creating a Laravel application
+When you open your project in Kit, Kit will retrieve all the available artisan commands. No configuration needed.
 
-Creating a Laravel application is super easy.
+## Open a project
 
-### Steps
+1. Go to **Project -> Open Project...**.
+2. Select an existing Laravel application folder and click **Open**.
 
-1. Go to Project > New Project.
-2. Create a new folder, select the new folder and click Create.
+## Executing artisan commands
 
-This will create a fresh Laravel 5.8 application.
+<img src="https://github.com/tmdh/laravel-kit/blob/master/screenshots/artisan-dark.jpg?raw=true" width="800">
 
-## Opening an existing Laravel application
 
-You can also open an existing Laravel project.
+The left sidebar contains a list of all artisan commands in your project except `queue`. Select a command and all the detailed inputs will appear. fill in your arguments and options and you will see you output in the **Terminal** section.
 
-### Steps
+If you execute `route:list --json`, you will be able see the routes in a table format, by checking on **Show JSON as table**.
 
-1. Go to Project > Open Project.
-2. Select an existing Laravel application folder and click Open.
+To reload all the artisan commands, Go to **Project -> Reload Project**.
 
-**N.B: The project will be opened if `php artisan -V` command returns no error.**
+## Serving the application
 
-## Executing an artisan command
+Go to **Artisan**. Click **Serve** from the top bar to serve. This will execute `php artisan serve`. Then click **Stop** to stop serving the application.
 
-You can execute 61 artisan commands with Laravel Kit. There are 6 artisan command sections in Laravel Kit - **Auth**, **Migrate**, **Make**, **Route**, **Queue**, **More**.
-
-| Section | Artisan commands                         |
-| ------- | ---------------------------------------- |
-| Auth    | `make:auth`, `auth:clear-resets`         |
-| Migrate | `migrate`, `migrate:fresh`, `migrate:install`, `migrate:refresh`, `migrate:rollback` |
-| Make    | `make:auth`, `make:command`, `make:controller`, `make:event`, `make:factory`, `make:job`, `make:listener`, `make:mail`, `make:middleware`, `make:migration`, `make:model`, `make:motification`, `make:policy`, `make:provider`, `make:request`, `make:resource`, `make:seeder`, `make:test` |
-| Route   | `route:cache`, `route:clear`             |
-| Queue   | `queue:failed-table`, `queue:flush`, `queue:restart`, `queue:table`, `queue:forget`, `queue:listen`, `queue:retry`, `queue:work` |
-| More    | `clear-compiled`, `env`, `inspire`, `up`, `config:cache`, `config:clear`, `cache:table`, `event:generate`, `notifications:table`, `package:discover`, `schedule:run`, `session:table`, `storage:link`, `view:clear`, `down`, `optimize`, `preset`, `app:name`, `cache:clear`, `cache:forget`, `db:seed`, `key:generate`, `vendor:publish` |
-
-## Console
-
-If you want see the full output of a command execution, then go to **Console** section.
-
-## Top bar
-
-There are 3 buttons in the top bar of Laravel Kit: **Serve**, **Show in Explorer**, **Open in Editor**.
-
-### Serve
-
-Click **Serve** button to serve. Then click **Stop serving** button to stop serving application.
-
-### Show in Explorer
-
-Click **Show in Explorer** button to show the project directory in Finder (for macOS) or Explorer (for Windows).
-
-### Open in Editor
+## Openiing in code editor
 
 By clicking **Open in Editor**, you can open your project with your favorite text editor. You must specify *Open in Editor* command in *Settings*. These are the commands for several text editors:
 
 - Sublime Text 3 - `subl .` [macOS](https://gist.github.com/adrianorsouza/df4759b0583dcd112da4) | [Windows](https://stackoverflow.com/questions/39691547/sublime-text-3-subl-command-not-working-in-windows-10#answer-39713501)
 - Visual Studio Code - `code .` [macOS](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line) | [Windows](https://code.visualstudio.com/docs/setup/windows#_installation)
+
+## Tinker
+
+Tinker brings an evolved way to tinker with your application. Go to **Tinker** and type your code on the left code editor powered by Monaco Editor and click **Tinker** in the bottom of the screen. The output will be shown in the right editor.
+
+## Dark Theme
+
+Dark theme for this app is only for subscribers. Go [here](https://gum.co/laravel-kit) and become a backer. You will receive a license key in your email.
+
+Go to **Settings** and enter the license key and click **Activate license key**. Then you can choose your preferred theme.
+
+Do not share the license key publicly and doing so may deactivate the license.
+
+## What's next?
+
+- Bug fixes
+- Eloquent Database Browser
+- Previewing Emails
+
+Thanks for reading the wiki.
