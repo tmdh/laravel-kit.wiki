@@ -54,5 +54,6 @@ Do not share the license key publicly and doing so may deactivate the license.
 - Bug fixes
 - Eloquent Database Browser
 - Previewing Emails
+- Docker Support
 
 Thanks for reading the wiki.
