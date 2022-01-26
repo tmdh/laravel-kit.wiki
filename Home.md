@@ -45,7 +45,7 @@ By clicking **Open in Editor**, you can open your project with your favorite tex
 
 ## Tinker
 
-Tinker brings an evolved way to tinker with your application. Go to **Tinker** and type your code on the left code editor powered by Monaco Editor (vscode) and click **Tinker** in the bottom of the screen. The output will be shown in the right editor.
+Tinker brings an evolved way to tinker with your application. Go to **Tinker** and type your code on the left code editor powered by Monaco Editor (vscode) and click **Tinker** in the bottom of the screen or press `Ctrl+T` on your keyboard. The output will be shown in the right editor.
 
 ## What's next?
 
