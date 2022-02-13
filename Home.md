@@ -53,4 +53,6 @@ Tinker brings an evolved way to tinker with your application. Go to **Tinker** a
 - Previewing Emails
 - Docker and SSH Support
 
+Also I have no obligation to implement new features. And I make no money out of this app. So any [donation](https://ko-fi.com/tareque) or PR is welcome.
+
 Thanks for reading the wiki.
